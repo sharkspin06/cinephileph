@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Cinephile — Your life, in film</title>
+  <meta name="description" content="Cinephile ka ba? A dating and friendship app for film lovers. Match through your top 4 films, swipe on taste, and find someone to watch with.">
+  <link rel="icon" type="image/png" href="assets/white.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="poster-bg" aria-hidden="true"><div class="pbg-grid" id="pbgGrid"></div><div class="pbg-tint"></div></div>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="vignette" aria-hidden="true"></div>
+
+  <header class="nav">
+    <a href="#" class="brand"><img src="assets/logo2%20no%20bg%20white.png" alt="The Cinephile — cinephile ka ba?"></a>
+    <a href="https://www.cinephileph.com" class="nav-cta" target="_blank" rel="noopener">Get the app</a>
+  </header>
+
+
+  <!-- ============ THE STAGE (pinned, scroll-driven) ============ -->
+  <section class="stage" id="stage">
+    <div class="stage-pin">
+      <div class="beam" aria-hidden="true"></div>
+
+      <div class="hero-type">
+        <p class="eyebrow-top">A dating app for film lovers</p>
+        <h1><span class="the" data-split>The</span><span class="word" data-split>Cinephile</span></h1>
+      </div>
+
+      <div class="scene">
+        <div class="fit">
+          <div class="shift">
+            <div class="intro">
+              <div class="mouse">
+                <div class="tilt">
+                  <div class="wall" id="wall"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-meta">
+        <span class="scroll-cue">Scroll to roll <i></i></span>
+      </div>
+
+      <div class="cap cap-q">
+        <div class="cap-card">
+          <h2><span class="ln"><span>Cinephile</span></span><span class="ln"><em>ka ba?</em></span></h2>
+        </div>
+      </div>
+      <div class="cap cap-a">
+        <div class="cap-card">
+          <h2><span class="ln"><span>If yes,</span></span><span class="ln"><em>join na!</em></span></h2>
+        </div>
+      </div>
+
+      <div class="feat-text">
+        <article class="ft">
+          <span class="num">01 / Welcome</span>
+          <h2>Where film lovers <em>find each other.</em></h2>
+          <p>A dating and friendship app for people who would rather talk about films than the weather.</p>
+        </article>
+        <article class="ft">
+          <span class="num">02 / Top 4</span>
+          <h2>Your top 4 <em>says it all.</em></h2>
+          <p>Pick the four films that define you. It’s the first thing people see, and the best conversation starter there is.</p>
+        </article>
+        <article class="ft">
+          <span class="num">03 / Swipe</span>
+          <h2>Swipe on <em>taste.</em></h2>
+          <p>See someone’s favorite films before anything else. If your top 4s click, you probably will too.</p>
+        </article>
+        <article class="ft">
+          <span class="num">04 / Profile</span>
+          <h2>A profile that’s <em>all you.</em></h2>
+          <p>Your photos, top films, favorite genres and Letterboxd link, in light or dark mode.</p>
+        </article>
+        <article class="ft">
+          <span class="num">05 / Here for</span>
+          <h2>Date, or find a <em>film buddy.</em></h2>
+          <p>Looking for love, friendship or someone to catch the next release with? Set what you’re here for, plus distance and age range.</p>
+        </article>
+      </div>
+
+      <div class="lb lb-top" aria-hidden="true"></div>
+      <div class="lb lb-bot" aria-hidden="true"></div>
+    </div>
+  </section>
+
+  <!-- ============ MARQUEE ============ -->
+  <section class="marquee" aria-label="Join the Cinephile beta program">
+    <div class="marquee-track" id="marquee"></div>
+  </section>
+
+  <!-- ============ DOWNLOAD / CTA ============ -->
+  <section class="cta" id="download">
+    <div class="cta-copy">
+      <p class="eyebrow-top">Roll credits</p>
+      <h2>Your next favorite film is <em>already waiting.</em></h2>
+      <p class="cta-sub">Coming soon to iOS and Android.</p>
+      <div class="stores">
+        <div class="store soon" aria-disabled="true">
+          <svg viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg>
+          <span><small>Soon on the</small>App Store</span>
+        </div>
+        <div class="store soon" aria-disabled="true">
+          <svg viewBox="0 0 24 24"><path d="M6 3l14 9-14 9z"/></svg>
+          <span><small>Soon on</small>Google Play</span>
+        </div>
+      </div>
+    </div>
+    <div class="cta-phones" id="ctaPhones"></div>
+  </section>
+
+  <footer class="footer">
+    <span class="brand"><img src="assets/logo2%20no%20bg%20white.png" alt="The Cinephile"></span>
+    <span>© 2026 The Cinephile Team.</span>
+    <nav><a href="https://www.cinephileph.com/privacy/" target="_blank" rel="noopener">Privacy</a><a href="https://www.cinephileph.com/terms/" target="_blank" rel="noopener">Terms</a><a href="mailto:cinephilesupport01@gmail.com">cinephilesupport01@gmail.com</a></nav>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="js/screens.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
