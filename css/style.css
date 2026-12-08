@@ -126,6 +126,33 @@ em { font-family: var(--serif); font-style: normal; font-weight: inherit; color:
 .scroll-cue i { width: 1px; height: 40px; background: linear-gradient(var(--ink), transparent); animation: cue 1.6s infinite; transform-origin: top; }
 @keyframes cue { 0% { transform: scaleY(0); } 60% { transform: scaleY(1); } 100% { transform: scaleY(1); opacity: 0; } }
 
+/* swipe hint under the phone lineup (touch screens only; shown by the timeline) */
+.swipe-hint { display: none; }
+@media (pointer: coarse) {
+  .swipe-hint {
+    position: absolute; z-index: 5; left: 50%; bottom: max(28px, 5svh); transform: translateX(-50%);
+    display: flex; align-items: center; gap: 6px; padding: 6px;
+    border-radius: 99px; background: rgba(11,10,9,.55); border: 1px solid rgba(255,255,255,.1);
+    -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px);
+    opacity: 0; visibility: hidden;
+  }
+}
+.sh-arrow {
+  width: 40px; height: 40px; border: 0; border-radius: 50%; background: rgba(255,255,255,.08);
+  color: var(--ink); font: 500 24px/1 var(--sans); display: grid; place-items: center; padding-bottom: 3px; cursor: pointer;
+  -webkit-tap-highlight-color: transparent; transition: background .2s, opacity .2s;
+}
+.sh-arrow:active { background: rgba(255,255,255,.2); }
+.sh-arrow:disabled { opacity: .3; }
+.sh-mid { display: flex; flex-direction: column; align-items: center; gap: 6px; min-width: 74px; }
+.sh-label { white-space: nowrap; font-family: var(--mono); font-weight: 600; font-size: 11px; letter-spacing: .24em; text-transform: uppercase; color: var(--ink); padding-left: .24em; }
+.sh-label::before, .sh-label::after { content: '‹'; display: inline-block; margin: 0 6px; opacity: .5; animation: nudge 1.6s ease-in-out infinite; }
+.sh-label::after { content: '›'; animation-direction: reverse; }
+@keyframes nudge { 0%, 100% { transform: translateX(0); } 50% { transform: translateX(-3px); } }
+.sh-dots { display: flex; gap: 5px; }
+.sh-dots i { width: 5px; height: 5px; border-radius: 3px; background: rgba(255,255,255,.3); transition: width .3s, background .3s; }
+.sh-dots i.on { width: 14px; background: var(--ink); }
+
 .cap { position: absolute; z-index: 3; left: 0; right: 0; text-align: center; pointer-events: none; opacity: 0; padding: 0 20px; }
 .cap h2 { font-family: var(--serif); font-weight: 600; line-height: 1; }
 .cap-q, .cap-a {

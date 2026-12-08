@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>The Cinephile — Your life, in film</title>
+  <title>The Cinephile</title>
   <meta name="description" content="Cinephile ka ba? A dating and friendship app for film lovers. Match through your top 4 films, swipe on taste, and find someone to watch with.">
   <link rel="icon" type="image/png" href="assets/white.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -48,6 +48,16 @@
 
       <div class="hero-meta">
         <span class="scroll-cue">Scroll to roll <i></i></span>
+      </div>
+
+      <!-- touch screens only: shown while the 5-phone lineup is on screen -->
+      <div class="swipe-hint" aria-label="Swipe to see more screens">
+        <button class="sh-arrow" data-step="-1" aria-label="Previous screen">‹</button>
+        <div class="sh-mid">
+          <span class="sh-label">Swipe</span>
+          <span class="sh-dots"><i></i><i></i><i class="on"></i><i></i><i></i></span>
+        </div>
+        <button class="sh-arrow" data-step="1" aria-label="Next screen">›</button>
       </div>
 
       <div class="cap cap-q">

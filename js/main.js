@@ -263,7 +263,18 @@
         duration: 0.7, ease: 'power3.out', overwrite: 'auto',
       });
     });
+    // swipe hint: active dot + arrows greyed out at either end
+    dots.forEach((dot, i) => dot.classList.toggle('on', i === focus + 2));
+    arrows.forEach((b) => (b.disabled = focus + +b.dataset.step < -2 || focus + +b.dataset.step > 2));
   }
+
+  // swipe hint under the lineup: fades in with the lineup, out before the wall tilts
+  const dots = [...document.querySelectorAll('.sh-dots i')];
+  const arrows = [...document.querySelectorAll('.sh-arrow')];
+  arrows.forEach((b) => b.addEventListener('click', () => setFocus(focus + +b.dataset.step)));
+  tl.fromTo('.swipe-hint', { autoAlpha: 0, y: 12 }, { autoAlpha: 1, y: 0, duration: 0.3, immediateRender: false }, 1.15)
+    .to('.swipe-hint', { autoAlpha: 0, y: 12, duration: 0.2 }, 1.75)
+    .fromTo('.swipe-hint', { autoAlpha: 0, y: 12 }, { autoAlpha: 1, y: 0, duration: 0.3, immediateRender: false }, 16.3);
   // scrolling away from the lineup puts the hero phone back in front
   tl.eventCallback('onUpdate', () => { if (focus !== 0 && !inLineup()) setFocus(0); });
 
